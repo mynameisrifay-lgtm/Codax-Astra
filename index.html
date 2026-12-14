@@ -131,6 +131,49 @@
   .hero:before { font-size: clamp(34px, 10vw, 40px) !important; }
 }
 
+
+/* Professional refinement — retain the black and red identity */
+.site-nav{height:64px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20;background:rgba(8,8,8,.94);backdrop-filter:blur(14px)}
+.nav-brand{font:700 11px "DM Mono",monospace;letter-spacing:.08em;color:var(--white)}
+.nav-brand span{color:var(--red)}
+.nav-links{display:flex;gap:30px}
+.nav-links a,.nav-cta{font:10px "DM Mono",monospace;text-transform:uppercase;color:#aaa;transition:color .2s}
+.nav-links a:hover,.nav-cta:hover{color:var(--red)}
+.nav-cta{border:1px solid #633039;padding:9px 13px;color:var(--white)}
+.nav-cta span{color:var(--red);margin-left:8px}
+.hero-actions{display:flex;align-items:center;gap:18px;margin-top:22px;flex-wrap:wrap}
+.primary-action{display:inline-flex;align-items:center;gap:22px;background:var(--red);color:#fff;padding:12px 16px;font:10px "DM Mono",monospace;text-transform:uppercase;transition:background .2s,transform .2s}
+.primary-action:hover{background:#f02a40;transform:translateY(-2px)}
+.primary-action span{font-size:15px}
+.secondary-action{font:10px "DM Mono",monospace;text-transform:uppercase;color:#aaa;border-bottom:1px solid #633039;padding:8px 0}
+.project-art{transition:transform .35s,border-color .35s}
+article:hover .project-art{transform:translateY(-4px);border-color:var(--red)}
+article{min-width:0}
+.project-meta div:nth-child(2){min-width:0;overflow-wrap:anywhere}
+.contact-item{min-width:0;overflow-wrap:anywhere}
+.contact-item a{color:var(--white);text-decoration:underline;text-decoration-color:#633039;text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--red);outline-offset:4px}
+@media(max-width:640px){
+ .site-nav{height:58px;gap:10px}
+ .nav-brand{font-size:9px}
+ .nav-links{gap:12px}
+ .nav-links a{font-size:8px}
+ .nav-cta{font-size:8px;padding:8px}
+ .hero-actions{gap:14px;margin-top:18px}
+ .primary-action{padding:11px 12px;font-size:9px}
+}
+@media(max-width:360px){
+ .site-nav{gap:6px}
+ .nav-brand{font-size:8px}
+ .nav-brand span{display:none}
+ .nav-links{gap:9px}
+ .nav-links a,.nav-cta{font-size:7px}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
+}
+
 </style>
 </head>
 <body>
@@ -138,6 +181,12 @@
   <div><strong>[YOUR ROLE]</strong><span>[CREATIVE / PROFESSIONAL TITLE]</span></div>
   <div class="availability"><span>AVAILABLE FOR [OPPORTUNITIES]</span><i class="dot"></i></div>
 </header>
+
+<nav class="site-nav wrap" aria-label="Main navigation">
+  <a class="nav-brand" href="#">[YOUR BRAND]<span> / PORTFOLIO</span></a>
+  <div class="nav-links"><a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
+  <a class="nav-cta" href="#contact">Let's talk <span>↗</span></a>
+</nav>
 <main>
 <section class="hero wrap">
   <div class="hero-copy">
@@ -146,6 +195,7 @@
     <div class="role">[YOUR PROFESSION / SPECIALTY]</div>
     <p class="intro">[Write a short introduction about what you do, what you care about, and the value you bring to your work.]</p>
     <div class="pill"><i class="dot"></i> [YOUR LOCATION OR AVAILABILITY]</div>
+    <div class="hero-actions"><a class="primary-action" href="#projects">Explore projects <span>↘</span></a><a class="secondary-action" href="#contact">Get in touch ↗</a></div>
   </div>
   <div class="hero-visual"><div class="portrait"></div><div class="side-note"><b>✳</b>[A short statement about your approach or creative philosophy.]</div></div>
 </section>
