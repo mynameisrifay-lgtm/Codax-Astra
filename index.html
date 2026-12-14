@@ -82,6 +82,18 @@
   .entry { font-size: 10px; }
 }
 
+
+/* Fix oversized background word on tablet and phone */
+@media (min-width: 641px) and (max-width: 900px) {
+  .hero:before { font-size: clamp(90px, 15vw, 135px) !important; left: 0; letter-spacing: -.055em; max-width: 100%; }
+}
+@media (max-width: 640px) {
+  .hero:before { font-size: clamp(48px, 17.5vw, 112px) !important; left: 0; top: 70px; letter-spacing: -.06em; line-height: .9; max-width: 100%; white-space: nowrap; }
+}
+@media (max-width: 360px) {
+  .hero:before { font-size: clamp(44px, 16.5vw, 60px) !important; }
+}
+
 </style>
 </head>
 <body>
